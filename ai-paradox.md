@@ -34,7 +34,7 @@ It’s ironic then that the pure nature of our intelligence means that we can’
 
 We’re at a moment where we’re about to collectively realize that we’ve spent trillions of dollars chasing an architectural dead end. That moment is a chance for sober second thought. Not to ask “can we do this”, because I believe in the infinite capability of human collective ingenuity, but rather to ask “should we do this”? Is this really a road we want to walk down?
 
-Maybe our saving grace as a species can be that when that future intelligence looks back and investigates how it came to be that we built it the way we did, it sees that there were some that said “Don’t do it!”.
+Maybe our saving grace as a species can be that when that future intelligence looks back and investigates how it came to be that we built it the way we did, it sees that there were some that said "Hold up, what are we actually doing?".
 
 ---
 
